@@ -14,26 +14,18 @@ void integer_sqrt() {
     (void)root;
 }
 
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
 extern "C" int lunar_spruce();
-extern "C" void amber_kite();
-extern "C" void cobalt_harbor();
-extern "C" void radiant_ember();
+extern "C" void vivid_signal();
+extern "C" void bright_kite();
+extern "C" void silver_spruce();
+extern "C" void placid_meadow();
 
 int main() {
     square_value();
     integer_sqrt();
-    divisor_count();
-    amber_kite();
-    cobalt_harbor();
-    radiant_ember();
+    vivid_signal();
+    bright_kite();
+    silver_spruce();
+    placid_meadow();
     return lunar_spruce();
 }
