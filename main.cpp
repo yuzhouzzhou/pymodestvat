@@ -14,18 +14,39 @@ void integer_sqrt() {
     (void)root;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
 extern "C" int lunar_spruce();
-extern "C" void vivid_signal();
-extern "C" void bright_kite();
-extern "C" void silver_spruce();
-extern "C" void placid_meadow();
+extern "C" void mellow_quartz();
+extern "C" void hidden_lantern();
+extern "C" void golden_compass();
+extern "C" void swift_cove();
 
 int main() {
     square_value();
     integer_sqrt();
-    vivid_signal();
-    bright_kite();
-    silver_spruce();
-    placid_meadow();
+    divisor_count();
+    count_bits();
+    mellow_quartz();
+    hidden_lantern();
+    golden_compass();
+    swift_cove();
     return lunar_spruce();
 }
